@@ -8,9 +8,9 @@ A make.fun bounty entry for "Best Excuse Wins": one spoken line, one sentence un
 
 The line:
 
-> At 4:58 I sent it to the family group chat instead of the client, where it got 14 likes, three fire emojis, and zero signatures.
+> I sent the workbook at 4:59 with the salary tab still in it. The client got the report, everyone's pay, and mine.
 
-The mechanism is an escalating wrong-audience turn. The work was finished and sent on time — just to the wrong people, two minutes before the deadline, when there is no time left to notice and resend. The family group chat then does exactly what a family group chat does: it reacts warmly and uselessly. The rule-of-three list climbs (14 likes, three fire emojis) and lands on the one response the deadline actually needed and never got: zero signatures. The concrete anchors (4:58, 14 likes) make it sound like a real confession, and the punch is the last two words.
+The mechanism is a hidden-tab exposure that cannot be unsent. The workbook went out one minute before the deadline with the salary tab still inside — the one tab every office worker fears sending. The consequence escalates in three beats: the client got the report they asked for, then everyone's pay, then the sender's own. The concrete anchor (4:59) makes it sound like a real confession, the damage is irreversible the moment the email lands, and the punch is the last two words: "and mine."
 
 `main.ts` holds the line as a constant, validates it against the bounty gate (1–140 characters including the trailing newline, not only white space, single line), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
 
