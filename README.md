@@ -26,6 +26,14 @@ This is v2, written after round 2 of the blind judging placed v1 at rank 33 of 3
 
 The salary-tab exposure also beats the wrong-audience mechanism of v1 on consequence: likes and emojis can be laughed off by Friday, but a client who has seen the whole payroll cannot unsee it, and neither can the colleagues whose pay was in the file.
 
+## Round history
+
+- v1 ("14 Likes, Zero Signatures") counted from round 1 and finished round 1 at rank 118 of 2,696 with a judge score of 665482.
+- In round 2 the same line climbed to rank 33 of 3,222 with a score of 684201, only 746 points behind rank 32 and 3,801 behind rank 28.
+- Ten places pay, so rank 33 still earns nothing; v2 exists because the gap to the paid zone is small enough that a sharper consequence can plausibly close it.
+- The field kept growing between rounds (3,593 submissions at the last check), which is why v2 was judged pairwise against the round-2 neighbours rather than the weaker round-1 board.
+- Under the latest-counts rule this entry replaces v1 for the final round, so v2 had to beat v1 itself, not merely differ from it: the salary tab wins on irreversibility, on speed of landing, and on tightness (114 characters against 129).
+
 ## Run it
 
 ```sh
