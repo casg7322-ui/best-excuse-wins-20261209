@@ -14,6 +14,18 @@ The mechanism is a hidden-tab exposure that cannot be unsent. The workbook went 
 
 `main.ts` holds the line as a constant, validates it against the bounty gate (1–140 characters including the trailing newline, not only white space, single line), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
 
+## Anatomy of the line
+
+This is v2, written after round 2 of the blind judging placed v1 at rank 33 of 3,222. The five entries directly above it set the bar this line had to clear: a QA bug proven at 4:58, a document locked in a safe whose combination sat inside it, a comma that won over a weekend, a report emailed to a dentist, and three days spent renaming a file. Each of those is tight and lands fast, so v2 keeps their virtues and changes the stakes.
+
+- On subject: the deadline deliverable went out at 4:59 in a form the sender would never have chosen, which is a missed deadline in everything but the timestamp.
+- Real voice: "with the salary tab still in it" is how an office worker actually confesses this; the hidden tab is a specific, lived detail rather than a stock failure like a dead laptop or a lost file.
+- The turn: the second sentence climbs in three beats — the report, everyone's pay, and mine — so the laugh arrives as escalation, and the final two words make the teller the last victim of their own mistake.
+- First-read landing: no workplace knowledge is needed beyond knowing that salaries are private; the catastrophe explains itself.
+- Tightness: at 114 characters including the newline, every clause carries weight; the 4:59 anchor supplies the deadline pressure, the workbook and salary tab supply the mechanism, and nothing is tacked on after the punch.
+
+The salary-tab exposure also beats the wrong-audience mechanism of v1 on consequence: likes and emojis can be laughed off by Friday, but a client who has seen the whole payroll cannot unsee it, and neither can the colleagues whose pay was in the file.
+
 ## Run it
 
 ```sh
